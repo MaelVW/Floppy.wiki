@@ -29,7 +29,12 @@ gibt es keine Betas mehr – neue Releases sind reguläre Versionen.
 Die **Konsolen-Variante** (PowerShell) – bleibt als Variante im Setup erhalten, siehe
 [Konsolen-Variante](Konsolen-Variante).
 
-## Hinweis zu alten Releases
+## Hinweis zu den Release-Einträgen
 
-Auf der Release-Seite können ältere Einträge stehen (`v1.0.0`, ein früher `v2.0.0`), die aus der Zeit vor dem
-heutigen Versionsschema stammen. **Latest** ist immer die aktuelle Version. Eine Bereinigung ist als Issue vermerkt.
+- **v1.0.0** ist Version 1 (die Konsolen-Variante).
+- Der Eintrag **„v2.0.0“** ist ein Versehen: Er enthält das Setup der ersten Beta (`FloppyHubSetup-2.0.0-beta.1.exe`).
+  Eine Version 2.0.0 als Endversion gab es nie – auf die Betas folgte direkt 3.0.0. Die Bereinigung ist als
+  [Issue #8](https://github.com/MaelVW/Floppy/issues/8) vermerkt.
+- **Latest** ist immer die aktuelle Version.
+
+Wie es weitergeht: [Roadmap](Roadmap).
