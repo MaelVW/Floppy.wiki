@@ -1,0 +1,35 @@
+# Versionen
+
+Die vollständigen Release-Texte stehen bei den [Releases](https://github.com/MaelVW/Floppy/releases) und im Ordner
+[`docs/releases`](https://github.com/MaelVW/Floppy/tree/main/docs/releases).
+
+Versionsschema: `MAJOR.MINOR.PATCH`; Versionen **mit Bindestrich** (`-beta.N`) sind Vorabversionen. Ab **3.0.0**
+gibt es keine Betas mehr – neue Releases sind reguläre Versionen.
+
+## 3.0.0 – der erste richtige Release (2026-09-21)
+
+- Behebt Issue [#5](https://github.com/MaelVW/Floppy/issues/5): Sperren im Offenen Chat lassen sich jederzeit aufheben
+  (Gesperrte bleiben still verbunden und erfahren Aufhebung/Ablauf).
+- Neue `README.md`, dieses Wiki, Aufräumen im Repository.
+- Enthält alles aus den Betas (siehe unten). Ab jetzt wird `main` der Stand des letzten Releases.
+
+## Die Betas 2.0.0-beta.x
+
+| Version | Datum | Inhalt |
+|---|---|---|
+| **beta.6** | 2026-09-21 | **Automatisches Update**: „Jetzt aktualisieren“ lädt das Setup vom offiziellen Release, prüft SHA-256, installiert im Hintergrund, startet neu. Update-Prüfung auch bei länger laufender App (alle 45 Minuten) |
+| **beta.5** | 2026-09-21 | **Admin und Moderation** im Offenen Chat: „(Admin)“-Kennzeichnung, signierte Sperren mit Grund und Dauer, Moderationsliste |
+| **beta.4** | 2026-09-18 | **Zusätzliche Laufwerke** (bis zu zwei neben `A:`), **Schachfiguren als Pixel-Art** |
+| **beta.3** | 2026-09-18 | **Schach im Chat**; mehr Bausteine im Level-Editor (farbige Disketten, begrenzte Reichweite) |
+| **beta.2** | 2026-09-18 | **Offener Chat** statt Debug-Chat, Update-Hinweis beim Start, WLAN-Empfehlung beim Wechsel ins lokale Netz |
+| **beta.1** | 2026-09-17 | die **App**: Diskette, Vertrauensliste, Bespielen, Bibliothek mit Covern, Laufwerke, Chat, Minispiel mit Editor und Rangliste, Hell/Dunkel, Deutsch/Englisch |
+
+## Version 1
+
+Die **Konsolen-Variante** (PowerShell) – bleibt als Variante im Setup erhalten, siehe
+[Konsolen-Variante](Konsolen-Variante).
+
+## Hinweis zu alten Releases
+
+Auf der Release-Seite können ältere Einträge stehen (`v1.0.0`, ein früher `v2.0.0`), die aus der Zeit vor dem
+heutigen Versionsschema stammen. **Latest** ist immer die aktuelle Version. Eine Bereinigung ist als Issue vermerkt.
