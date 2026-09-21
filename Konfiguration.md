@@ -5,7 +5,7 @@ Es gibt **zwei** Einstellungsdateien:
 | Datei | Ort | Wer liest sie | Inhalt |
 |---|---|---|---|
 | `FloppyLauncher.ini` | Programmordner (Standard `%LOCALAPPDATA%\Programs\FloppyHub`) | Motor **und** Konsolen-Variante | Laufwerke, Sicherheit, Log, Hub-Auslöser |
-| `app.ini` | `%LOCALAPPDATA%\FloppyHub` | nur die App | Design, Sprache, Cover, Spielername, Chat-Server, Update |
+| `app.ini` | `%LOCALAPPDATA%\FloppyHub` | nur die App | Design, Sprache, Cover, Steam-Ordner, Spielername, Chat-Server, Update |
 
 Beide sind **optional** – fehlen sie, gelten Standardwerte. Format: `schluessel = wert`; Text nach `;` oder `#` ist
 Kommentar; Listen mit Komma oder Semikolon trennen.
@@ -75,6 +75,7 @@ Kommandozeilen-Parameter von `FloppyLauncher.ps1` Vorrang.
 | `[ui]` | `language` | `de` | `de` oder `en` |
 | `[ui]` | `scale` | `0` | Größe der Oberfläche (0 = automatisch) |
 | `[library]` | `load_covers` | `true` | Steam-Cover aus dem Internet laden |
+| `[library]` | `steam_path` | *(leer)* | Ordner mit `steam.exe` für *Steam durchsuchen* (ab 3.2). Leer = Steam wird selbst gesucht (Registrierung, Standardordner). Wird beim Wählen im Fenster gespeichert; ein Ordner, der nicht mehr stimmt, wird übergangen ([Bibliothek](Bibliothek-und-Bespielen)) |
 | `[app]` | `first_run_done` | `false` | ob der Willkommensdialog schon kam |
 | `[app]` | `quit_hotkey` | *(leer)* | **Sofort beenden:** Tastenkombination, die die App ohne Rückfrage schließt, z. B. `Ctrl+F12` (ab 3.1). Nie Alt+F4; ungeeignete Werte werden ignoriert – am besten in den Optionen festlegen ([Die App im Überblick](Die-App-im-Ueberblick)) |
 | `[game]` | `player` | *(leer)* | dein Name in der Minispiel-Bestenliste (höchstens 16 Zeichen) |

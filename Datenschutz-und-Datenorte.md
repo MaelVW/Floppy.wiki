@@ -12,7 +12,8 @@ Entwickler.
 | **Chat online** | `ntfy.sh` (oder dein eigener Server aus `[chat] server`) | verschlüsselte, signierte Nachrichten; der Dienst speichert nichts (`Cache: no`), sieht aber deine IP-Adresse |
 | **Chat lokal** | nur private Adressen im eigenen Netz | kein Dienst beteiligt |
 
-Sonst nichts. Ohne Internet funktionieren Disketten, Bibliothek, Bespielen, Laufwerke, Minispiel und Chat im lokalen
+Sonst nichts – auch **Steam durchsuchen** (ab 3.2) bleibt auf deinem PC und liest nur Dateien von Steam. Ohne Internet
+funktionieren Disketten, Bibliothek, Bespielen, Laufwerke, Minispiel und Chat im lokalen
 Netz weiter.
 
 ## Was im Chat sichtbar ist
@@ -34,6 +35,7 @@ Netz weiter.
 |---|---|
 | `FloppyLauncher.ini` | Einstellungen von Motor und Konsole ([Konfiguration](Konfiguration)) |
 | `library.csv` | Bibliothek |
+| `library.csv.bak` | Sicherung der Bibliothek von vor dem letzten Eintragen mit *Steam durchsuchen* (ab 3.2) |
 | `FloppyLauncher.log` (+ `.old`) | Protokoll des Motors |
 
 Ist der Programmordner schreibgeschützt (z. B. nach `C:\Program Files` installiert), weichen Log und `library.csv`
@@ -57,6 +59,6 @@ Schlüssel-Diskette.
 
 ## Alles löschen
 
-Deinstallieren (*Einstellungen → Apps* oder `unins000.exe`). `FloppyLauncher.ini` und `library.csv` bleiben absichtlich
+Deinstallieren (*Einstellungen → Apps* oder `unins000.exe`). `FloppyLauncher.ini`, `library.csv` (und `library.csv.bak`) bleiben absichtlich
 liegen (deine Daten) und lassen sich von Hand löschen, ebenso `%LOCALAPPDATA%\FloppyHub`.
 Um nur die **Chat-Identität** loszuwerden (neue ID), den Ordner `chat\` löschen.

@@ -13,6 +13,9 @@ Floppy Hub startet Programme, weil eine Diskette es sagt. Damit daraus kein Einf
   Pfade werden abgelehnt.
 - **Nur erlaubte Endungen** (`.exe`, `.bat`, `.cmd`, einstellbar). Skripte wie `.ps1` starten nicht.
 - **Steam-IDs müssen aus Ziffern bestehen** und starten über `steam://rungameid/<ID>`.
+- **„Steam durchsuchen“ (ab 3.2) liest nur.** Es trägt ausschließlich Steam-IDs (Ziffern) ein; Namen aus Steams Dateien
+  werden von Steuer- und unsichtbaren Zeichen gesäubert und auf 120 Zeichen gekürzt. Gestartet wird weiterhin nur über
+  `steam://rungameid/<ID>` ([Bibliothek](Bibliothek-und-Bespielen)).
 - **Der Motor überträgt nie Pfade an die App**, nur kurze Befehle (`show`, `hub`, `confirm`, `game`). Die App wertet die
   Diskette immer selbst neu aus. Die Verbindung ist auf das eigene Windows-Konto beschränkt.
 

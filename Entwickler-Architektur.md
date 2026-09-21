@@ -37,7 +37,7 @@ Daneben die **Konsolen-Variante** (PowerShell, V1) – unabhängig, gleiche `gam
 |---|---|
 | Disketten-Regeln | `ReferenceFile` (game.txt lesen), `ReferenceWriter`, `LaunchPlanner` → `LaunchPlan`, `PathRules`, `LaunchGate`, `Starter`, `TrustStore` |
 | Motor | `MotorEngine` (Laufwerks-Überwachung, Watchers), `DiscWatcher`, `DriveProbe`, `DriveSnapshot`, `HubPipe` |
-| Dateien | `FloppyOptions` (INI), `IniDocument`, `FloppyPaths`, `LibraryCsv`, `LogFile`, `WriteGuard`, `SteamApps` |
+| Dateien | `FloppyOptions` (INI), `IniDocument`, `FloppyPaths`, `LibraryCsv`, `LogFile`, `WriteGuard`, `SteamApps`, `Vdf` (Parser für Valves Textformat `.vdf`/`.acf`), `SteamScanner` (installierte Steam-Spiele finden und in die Bibliothek eintragen) |
 | Chat | `ChatSession` (Zustandsmaschine), `ChatFrame`, `ChatPayload`, `ChatRoomKey`, `ChatIdentity`, `ChatAdmins`, `ChatBanList`, `ChatContacts`, `ChatLeaderboard`, Transporte `NtfyTransport`, `LanTransport`, `InMemoryChatNetwork` (Tests) |
 | Schach | `Chess/ChessBoard` (vollständige Regeln), `ChessTypes`, `Chat/ChessGame` |
 | Minispiel | `LevelPack`, `SokobanGame`, `GameScoring`, `ScoreBoard`, `LevelDraft` |
@@ -50,6 +50,10 @@ Daneben die **Konsolen-Variante** (PowerShell, V1) – unabhängig, gleiche `gam
 - **Zeit und Zufall sind austauschbar.** `ChatSession` bekommt Uhr, Transport und Zufall von außen – Tests laufen
   ohne Netz und ohne Warten (`Advance(seconds)`).
 - **Nichts Ausführbares von Disketten.** Levelpakete, Bestenlisten, `chat-key.txt`: reiner Text mit Größenlimits.
+- **Fremden Dateien nie trauen.** Der Parser für Steams Dateien (`Vdf`) wirft nie: kaputter, halb geschriebener oder
+  übergroßer Text ergibt `false`, die Verschachtelung ist begrenzt (Stapelschutz), und Steam darf die Datei weiter
+  beschreiben, während wir lesen. Namen daraus werden gesäubert, IDs müssen echte 32-Bit-Zahlen sein. `library.csv`
+  wird atomar geschrieben (erst nebenan, dann getauscht).
 - **Motor ↔ App nur über Befehle.** Die Pipe kennt `show`, `hub`, `confirm`, `game`; die App liest die Diskette selbst
   neu und vertraut nie Pfaden aus der Pipe.
 - **NativeAOT-Einschränkungen im Motor:** kein reflektionsbasiertes JSON – deshalb sind z. B. `bans.txt` und die

@@ -10,7 +10,7 @@ Bildschirme).
 | Ansicht | Was du dort tust |
 |---|---|
 | **Diskette** | Was ist eingelegt, und was passiert beim Einlegen? Inhalt der Diskette, Knopf *Jetzt starten*, *Aktualisieren* |
-| **Bibliothek** | Katalog bekannter Disketten mit Steam-Covern; starten, bearbeiten, auf eine Diskette schreiben |
+| **Bibliothek** | Katalog bekannter Disketten mit Steam-Covern; starten, bearbeiten, auf eine Diskette schreiben; *Steam durchsuchen…* trägt alle installierten Steam-Spiele auf einmal ein (ab 3.2, [Details](Bibliothek-und-Bespielen)) |
 | **Bespielen** | Eine `game.txt` mit Vorschau und Prüfung auf eine Diskette schreiben |
 | **Laufwerke** | Alle Wechseldatenträger mit Anschluss, Gerät, Seriennummer, Belegung (XP-Kuchendiagramm) |
 | **Chat** | Verschlüsselte Räume, Mitglieder, Kontakte, Rangliste – anpassbar mit Name, Farbe, Ton und Schriftgröße ([Chat](Chat)) |

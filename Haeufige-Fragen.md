@@ -35,6 +35,19 @@ Argumente geändert haben (Update, ausgetauschte Datei) – die App sagt dazu, w
 **Welche Laufwerke überwacht der Motor?** Immer `A:`, dazu bis zu zwei weitere Wechseldatenträger nach Wahl. Feste
 Laufwerke laufen nie von allein los.
 
+## Bibliothek
+
+**Wie trage ich alle meine Steam-Spiele auf einmal ein?** In der Bibliothek auf *Steam durchsuchen…* klicken (ab
+Version 3.2). Die App liest die Dateien von Steam, zeigt die installierten Spiele und wählt die neuen vor –
+*Hinzufügen* trägt sie ein. Kein Steam-Konto, kein Internet. [Details](Bibliothek-und-Bespielen)
+
+**Warum fehlt ein Spiel beim Steam-Scan?** Gefunden werden nur *installierte* Spiele – nur für sie legt Steam eine
+Datei an. Liegt ein Spiel auf einem abgesteckten Laufwerk, steht dieses als „nicht erreichbar“ unter der Liste.
+Steam-Laufzeiten wie „Steamworks Common Redistributables“ fehlen absichtlich.
+
+**Kann ich Einträge aus der Bibliothek löschen?** In der App noch nicht. In `library.csv` lässt sich eine Zeile von
+Hand entfernen; vor dem Eintragen mit dem Steam-Scan liegt die alte Datei als `library.csv.bak` daneben.
+
 ## Chat
 
 **Wie starte ich einen Chat?** Verschlüsselung eintippen (oder von Diskette laden) – wer dieselbe hat, ist im selben

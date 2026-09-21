@@ -6,6 +6,15 @@ Die vollständigen Release-Texte stehen bei den [Releases](https://github.com/Ma
 Versionsschema: `MAJOR.MINOR.PATCH`; Versionen **mit Bindestrich** (`-beta.N`) sind Vorabversionen. Ab **3.0.0**
 gibt es keine Betas mehr – neue Releases sind reguläre Versionen.
 
+## 3.2.0 – Steam-Bibliothek auf Knopfdruck (2026-09-21)
+
+- **Steam durchsuchen:** In der Bibliothek füllt ein Klick die Liste mit den installierten Steam-Spielen – auch von
+  weiteren Laufwerken, ohne Konto und ohne Internet. Neues ist vorausgewählt, Bestehendes bleibt unangetastet, vorher
+  gibt es eine Sicherung `library.csv.bak` – siehe [Bibliothek und Bespielen](Bibliothek-und-Bespielen).
+- Neue Einstellung `[library] steam_path` ([Konfiguration](Konfiguration)); `library.csv` wird jetzt sicher geschrieben
+  (erst nebenan, dann getauscht).
+- Haken in Listen sind im hellen Modus sichtbar; die Bibliothek bleibt auch mit vielen Einträgen flott.
+
 ## 3.1.0 – Chat persönlicher, Sofort beenden (2026-09-21)
 
 - **Chat anpassen:** Anzeigename, Namensfarbe, Benachrichtigung (Ton + blinkende Taskleiste), Hervorhebung von

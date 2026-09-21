@@ -26,7 +26,7 @@ Schach und Minispiel – und weiterhin als schlanke **Konsolen-Variante** (Power
 | [Erste Schritte](Erste-Schritte) | Die erste Diskette, Motor und App |
 | [Die App im Überblick](Die-App-im-Ueberblick) | Alle Ansichten der Oberfläche |
 | [game.txt-Referenz](game-txt-Referenz) | Was auf einer Diskette stehen darf – und was abgelehnt wird |
-| [Bibliothek und Bespielen](Bibliothek-und-Bespielen) | Katalog, Cover, Disketten beschreiben |
+| [Bibliothek und Bespielen](Bibliothek-und-Bespielen) | Katalog, Steam-Spiele automatisch eintragen, Cover, Disketten beschreiben |
 | [Laufwerke](Laufwerke) | Laufwerke-Ansicht, zusätzliche Laufwerke für alle ohne Diskettenlaufwerk |
 | [Chat](Chat) | Räume, Verschlüsselung, lokales Netz, Kontakte, Rangliste |
 | [Schach](Schach) | Schach gegeneinander im Chat |

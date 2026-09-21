@@ -39,6 +39,7 @@ sind nach Schwere eingefärbt und sagen meist genau, warum etwas nicht startet.
 |---|---|
 | Fenster zu klein/groß | *Optionen → Darstellung → Größe* |
 | Cover fehlen | Internet nötig (nur beim ersten Mal); *Optionen → Bibliothek*: Cover laden, Zwischenspeicher leeren |
+| „Steam durchsuchen“ findet Steam nicht oder ein Spiel fehlt | Im Fenster *Steam-Ordner wählen…* (der Ordner mit `steam.exe`). Gefunden werden nur **installierte** Spiele; ein Spiel auf einem abgesteckten Laufwerk erscheint erst, wenn das Laufwerk wieder dran ist – dann erneut suchen ([Bibliothek](Bibliothek-und-Bespielen)) |
 | Alles auf Werkseinstellung | App beenden, `%LOCALAPPDATA%\FloppyHub\app.ini` löschen |
 
 ## Fehler melden
