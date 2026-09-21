@@ -76,8 +76,14 @@ Kommandozeilen-Parameter von `FloppyLauncher.ps1` Vorrang.
 | `[ui]` | `scale` | `0` | Größe der Oberfläche (0 = automatisch) |
 | `[library]` | `load_covers` | `true` | Steam-Cover aus dem Internet laden |
 | `[app]` | `first_run_done` | `false` | ob der Willkommensdialog schon kam |
+| `[app]` | `quit_hotkey` | *(leer)* | **Sofort beenden:** Tastenkombination, die die App ohne Rückfrage schließt, z. B. `Ctrl+F12` (ab 3.1). Nie Alt+F4; ungeeignete Werte werden ignoriert – am besten in den Optionen festlegen ([Die App im Überblick](Die-App-im-Ueberblick)) |
 | `[game]` | `player` | *(leer)* | dein Name in der Minispiel-Bestenliste (höchstens 16 Zeichen) |
 | `[chat]` | `server` | *(leer)* | anderen ntfy-Server statt `https://ntfy.sh` nutzen (nur https) |
+| `[chat]` | `alias` | *(leer)* | Anzeigename im Chat, höchstens 20 Zeichen (ab 3.1, siehe [Chat](Chat)) |
+| `[chat]` | `color` | `0` | Namensfarbe: `0` = automatisch, `1`–`8` |
+| `[chat]` | `notify` | `off` | Ton und Taskleiste bei neuen Nachrichten, wenn der Chat nicht im Blick ist: `off`, `mentions` oder `all` |
+| `[chat]` | `highlight_mentions` | `true` | Nachrichten mit deinem Namen farbig hinterlegen |
+| `[chat]` | `font` | `normal` | Schrift im Chatverlauf: `small`, `normal`, `large` oder `huge` |
 | `[update]` | `feed_url` | *(leer)* | Update-Quelle; leer = offizieller GitHub-Feed |
 | `[update]` | `skipped_version` | *(leer)* | Version, bei der du im Update-Fenster **Später** gewählt hast – dafür kommt kein Hinweis mehr |
 

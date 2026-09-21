@@ -6,6 +6,15 @@ Die vollständigen Release-Texte stehen bei den [Releases](https://github.com/Ma
 Versionsschema: `MAJOR.MINOR.PATCH`; Versionen **mit Bindestrich** (`-beta.N`) sind Vorabversionen. Ab **3.0.0**
 gibt es keine Betas mehr – neue Releases sind reguläre Versionen.
 
+## 3.1.0 – Chat persönlicher, Sofort beenden (2026-09-21)
+
+- **Chat anpassen:** Anzeigename, Namensfarbe, Benachrichtigung (Ton + blinkende Taskleiste), Hervorhebung von
+  Erwähnungen und Schriftgröße – siehe [Chat](Chat).
+- **Sofort beenden:** frei wählbare Tastenkombination, die die App ohne Rückfrage schließt (nie Alt+F4) – siehe
+  [Die App im Überblick](Die-App-im-Ueberblick).
+- Beim „Als Kontakt speichern“ ist der Anzeigename der Person schon vorausgefüllt.
+- Neue Protokollfelder für Name und Farbe (ältere Versionen ignorieren sie): [Chat-Protokoll](Entwickler-Chat-Protokoll).
+
 ## 3.0.0 – der erste richtige Release (2026-09-21)
 
 - Behebt Issue [#5](https://github.com/MaelVW/Floppy/issues/5): Sperren im Offenen Chat lassen sich jederzeit aufheben

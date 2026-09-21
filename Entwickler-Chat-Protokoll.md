@@ -45,6 +45,32 @@ Der **Offene Chat** nutzt eine feste, öffentliche Verschlüsselung (`ChatRoomKe
 | `chessoffer` / `chessaccept` / `chessdecline` / `chessmove` / `chessresign` | Schach: Herausforderung, Annahme, Ablehnung, Halbzug (`e2e4`), Aufgabe |
 | `ban` / `unban` / `banlist` / `bancheck` | Moderation, siehe unten |
 
+## Profil: Anzeigename und Farbe (ab 3.1)
+
+`join`, `here` und `text` tragen optional zwei Felder des Absenders mit (`ChatPayload.Alias`, `ChatPayload.Color`):
+
+| Feld | Bedeutung |
+|---|---|
+| `a` | Anzeigename. Höchstens 32 Zeichen im Frame und keine Steuerzeichen – sonst ist die **ganze Nachricht** ungültig (`IsWellFormed`) |
+| `c` | Namensfarbe 1 bis 8; fehlt = automatisch |
+
+- **Der Empfänger prüft immer selbst** (`ChatProfile.Clean`): höchstens 20 Zeichen; nur Buchstaben, Ziffern und
+  ` -_.'!?+*~`; mindestens ein Buchstabe oder eine Ziffer; keine Klammern, Emojis, unsichtbaren oder kombinierenden
+  Zeichen. Namen, die `admin`, `moderator`, `system` oder `floppyhub` enthalten (Leer- und Satzzeichen weggelassen,
+  ohne Groß-/Kleinschreibung), übernimmt er nur von Admins (`_isAdmin(Fingerabdruck)`). Ein ungültiger Name wird nicht
+  übernommen, die Nachricht selbst bleibt gültig; die Farbe wird auf 1–8 begrenzt, sonst 0.
+- **Ältere Clients** ignorieren die Felder (unbekannte JSON-Felder werden übersprungen). Eine Nachricht *ohne* die Felder
+  setzt das Profil des Absenders zurück – „ohne Profil“ ist ein gültiger Zustand.
+- **Umbenennen im laufenden Chat:** `ChatSession.SetProfile` schickt sofort ein `here` mit den neuen Angaben. Weil auch
+  jeder `text` das Profil trägt, holen die anderen einen verpassten Beitritt automatisch nach.
+- **Nur im Speicher:** `ChatSession.ProfileOf(Fingerabdruck)` liefert das zuletzt bekannte Profil, auch nachdem jemand den
+  Raum verlassen hat (alte Zeilen behalten ihren Namen). Höchstens `4 × MaxMembers` Einträge.
+- **Nie Grundlage von Rechten.** Admin, Sperren und Kontakte hängen am Fingerabdruck. Im Chat steht zum Anzeigenamen die
+  ID-Endung (`ChatProfile.IdTag`, vier Ziffern) – nur ein Hinweis, keine Sicherheit. Ein gespeicherter Kontakt zeigt
+  seinen eigenen Namen ohne Endung und geht vor (`ChatService.NameOf`).
+- Für Oberflächen gibt es das Ereignis `ChatSession.LineAdded` (neue Zeile im UI-Thread); darauf baut die Benachrichtigung
+  auf (`ChatProfile.Mentions`, `ChatProfile.ShouldNotify`).
+
 ## Moderation im Offenen Chat
 
 - **Admin-Status:** `ChatAdmins.IsAdmin(fingerprint)` – Liste fester Fingerabdrücke im Programm. Nur Nachrichten, deren

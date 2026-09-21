@@ -55,6 +55,10 @@ startet `pcrun=` gar nicht. Steam-IDs und `run=` starten sofort.
 - Die **ID-Nummer** ist aus dem öffentlichen Schlüssel berechnet und lässt sich nicht fälschen. Der private Schlüssel
   liegt per Windows-Datenschutz (DPAPI) verschlüsselt auf deinem PC; eine kopierte Datei ist auf einem anderen Konto
   wertlos.
+- **Anzeigenamen** (ab 3.1) sind freiwillig und nur Anzeige. Fremde Namen werden streng geprüft (nur Buchstaben, Ziffern
+  und wenige Satzzeichen, höchstens 20 Zeichen, keine Klammern/Emojis/unsichtbaren Zeichen, „Admin“ & Co. nur für
+  Admins); die ID-Endung dahinter („Tom #1417“) ist ein Hinweis, kein Beweis. Rechte (Admin, Sperren) hängen nie am
+  Namen, sondern am Fingerabdruck. Verlässlich ist ein gespeicherter Kontakt.
 - Der **Offene Chat** ist absichtlich für alle lesbar (der Schlüssel ist öffentlich) – für Privates eine eigene
   Verschlüsselung nutzen. Details: [Chat](Chat), [Offener Chat, Admin und Moderation](Offener-Chat-Admin-und-Moderation),
   [Entwickler: Chat-Protokoll](Entwickler-Chat-Protokoll).

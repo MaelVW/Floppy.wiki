@@ -20,8 +20,10 @@ Netz weiter.
 - Nachrichten sind **Ende-zu-Ende verschlüsselt** – nur wer die Verschlüsselung des Raums kennt, kann sie lesen.
 - Der Dienst (ntfy.sh) sieht: **Themenname** (aus deiner Verschlüsselung abgeleitet, verrät sie nicht),
   **Nachrichtengröße**, **Zeitpunkt** und **IP-Adressen** der Teilnehmer.
-- Die anderen im Raum sehen deine **ID** (12 Ziffern, aus deinem öffentlichen Schlüssel), deinen Namen und Fingerabdruck.
-  Nicht deinen echten Namen, keine E-Mail.
+- Die anderen im Raum sehen deine **ID** (12 Ziffern, aus deinem öffentlichen Schlüssel) und deinen Fingerabdruck – und,
+  **nur wenn du sie in „Chat anpassen“ gesetzt hast** (ab 3.1), deinen **Anzeigenamen** und deine **Namensfarbe**. Beides
+  ist freiwillig; nimm keinen Namen, der dich verrät, wenn du das nicht willst. Deinen echten Namen und deine E-Mail sehen
+  sie nicht. Ton, Hervorhebung und Schriftgröße bleiben bei dir.
 - Der **Offene Chat** ist für alle lesbar (öffentliche Verschlüsselung).
 
 ## Wo liegen deine Daten?

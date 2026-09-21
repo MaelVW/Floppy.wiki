@@ -68,6 +68,9 @@ Adresse und Termin stehen noch nicht fest; sie werden hier bekanntgegeben.
 [Versionen](Versionen). Einen Fehler gefunden oder einen Wunsch? → [Fehlerbehebung](Fehlerbehebung),
 [Mitmachen](Mitmachen) und die [Issues](https://github.com/MaelVW/Floppy/issues).
 
+**Zuletzt fertig (Version 3.1):** [Chat anpassen](Chat) (Name, Farbe, Ton, Erwähnungen, Schriftgröße) und
+[Sofort beenden](Die-App-im-Ueberblick) per Tastenkombination.
+
 **Arbeitszweige im Repository**, jeweils zu einem Thema:
 
 | Zweig | Thema |

@@ -45,8 +45,37 @@ Schule mit gemeinsamer IP kann daran stoßen. Dann hilft das lokale Netz.
 - Der private Schlüssel liegt mit **Windows-Datenschutz (DPAPI)** verschlüsselt unter
   `%LOCALAPPDATA%\FloppyHub\chat\`; auf einem anderen Windows-Konto ist er wertlos.
 - Im Mitgliederbereich auf einen Namen klicken → **Als Kontakt speichern**. Bis zu 200 Kontakte mit eigenem Namen
-  (höchstens 24 Zeichen) liegen lokal; sie erscheinen im Raum, wo ihre ID sichtbar ist.
+  (höchstens 24 Zeichen) liegen lokal; sie erscheinen im Raum, wo ihre ID sichtbar ist. Hat sich die Person einen
+  Anzeigenamen gegeben, ist er schon vorausgefüllt.
 - Eine Nachricht ist immer **signiert** – man sieht, dass sie wirklich von dieser ID stammt.
+
+## Chat anpassen
+
+Im Chat rechts bei „Deine ID“ auf **Anpassen…** klicken (ab Version 3.1). Fünf Einstellungen – die ersten beiden sehen
+alle im Raum, der Rest bleibt bei dir:
+
+| Einstellung | Was sie macht |
+|---|---|
+| **Anzeigename** | Statt nur deiner ID sehen die anderen zum Beispiel „Tom #1417“ (Name plus die letzten vier ID-Ziffern). Leer lassen = nur die ID. |
+| **Namensfarbe** | Eine von acht Farben (im hellen und dunklen Modus jeweils gut lesbar) oder „Auto“ (aus dem Fingerabdruck, wie bisher). |
+| **Benachrichtigung** | Ton und blinkende Taskleiste, wenn eine Nachricht kommt, während der Chat nicht im Blick ist (anderes Fenster oder andere Ansicht): *Aus* (Standard), *nur wenn ich erwähnt werde* oder *bei jeder Nachricht*. Mit Testton-Knopf. |
+| **Erwähnungen hervorheben** | Nachrichten mit deinem Anzeigenamen (als ganzes Wort, auch `@Tom`, ohne Groß-/Kleinschreibung) oder deiner ganzen ID bekommen einen farbigen Hintergrund. Standard: an. |
+| **Schriftgröße** | Klein, Normal, Groß oder Sehr groß – für Verlauf und Eingabefeld. |
+
+**Regeln für Anzeigenamen:** höchstens 20 Zeichen; Buchstaben, Ziffern, Leerzeichen und `- _ . ' ! ? + * ~`. Keine
+Klammern, Emojis oder unsichtbaren Zeichen. „Admin“, „Moderator“, „System“ und „Floppy Hub“ dürfen nur Admins bzw. die
+App selbst tragen.
+
+**Wie andere dich sehen**
+
+- Wer dich als **Kontakt** gespeichert hat, sieht den Namen, den *er* vergeben hat (ohne Endung).
+- Sonst sehen sie deinen Anzeigenamen mit ID-Endung („Tom #1417“) – oder, wenn du keinen hast, deine ID.
+- Die Endung ist ein **Hinweis, kein Beweis**: Vier Ziffern lassen sich nachbauen. Wer sicher sein will, speichert die
+  Person als Kontakt. Das „(Admin)“-Zeichen hängt weiterhin nur an der Chat-Identität
+  ([Offener Chat, Admin und Moderation](Offener-Chat-Admin-und-Moderation)).
+- Name und Farbe sehen nur Nutzer ab Version 3.1; ältere Versionen zeigen dich weiter mit ID.
+
+Die Einstellungen stehen in `app.ini` unter `[chat]` ([Konfiguration](Konfiguration)).
 
 ## Rangliste
 

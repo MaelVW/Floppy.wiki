@@ -51,6 +51,10 @@ und bist bei Ablauf oder Aufhebung automatisch wieder dabei. Private Räume sind
 
 **Werden Nachrichten gespeichert?** Nein. Nicht bei dir (Verlauf ist beim Beenden weg), nicht beim Dienst.
 
+**Kann ich im Chat einen eigenen Namen und eine Farbe haben?** Ja, seit Version 3.1: im Chat rechts bei „Deine ID“ auf
+*Anpassen…*. Dort stellst du auch einen Ton bei neuen Nachrichten, die Hervorhebung von Erwähnungen und die
+Schriftgröße ein. [Chat anpassen](Chat)
+
 ## Updates
 
 **Wie aktualisiere ich?** Die App meldet sich selbst; *Jetzt aktualisieren* lädt das Setup, prüft die Prüfsumme,
@@ -62,6 +66,10 @@ installiert und startet Floppy Hub neu. Einstellungen und Bibliothek bleiben. [I
 [Versionen](Versionen)
 
 ## Sonstiges
+
+**Wie schließe ich Floppy Hub sofort?** Unter *Optionen → Sofort beenden* eine Tastenkombination festlegen (zum Beispiel
+Strg+F12, ab Version 3.1). Sie schließt die App ohne Rückfrage, solange das Fenster im Vordergrund ist; Alt+F4 lässt sich
+dafür nicht wählen. Der Motor läuft weiter. [Sofort beenden](Die-App-im-Ueberblick)
 
 **Kann ich eigene Minispiel-Level bauen und teilen?** Ja, mit dem Level-Editor; als Textdatei oder auf Diskette.
 [Minispiel](Minispiel-Diskettenlager)

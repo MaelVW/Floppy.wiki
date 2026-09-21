@@ -17,6 +17,9 @@ privaten Schlüssel der Identität signiert, und der Admin-Status hängt am voll
 
 Admins können nur **im Offenen Chat** wirken – private Räume sind nicht betroffen.
 
+Seit 3.1 kann sich jeder einen **Anzeigenamen** geben ([Chat anpassen](Chat)). Namen wie „Admin“, „Moderator“, „System“
+oder „Floppy Hub“ sind für alle anderen gesperrt, damit niemand so tut, als gehöre er dazu; Admins dürfen sie tragen.
+
 ## Sperren
 
 Ein Admin kann ein Mitglied **sperren**:

@@ -13,7 +13,7 @@ Bildschirme).
 | **Bibliothek** | Katalog bekannter Disketten mit Steam-Covern; starten, bearbeiten, auf eine Diskette schreiben |
 | **Bespielen** | Eine `game.txt` mit Vorschau und Prüfung auf eine Diskette schreiben |
 | **Laufwerke** | Alle Wechseldatenträger mit Anschluss, Gerät, Seriennummer, Belegung (XP-Kuchendiagramm) |
-| **Chat** | Verschlüsselte Räume, Mitglieder, Kontakte, Rangliste |
+| **Chat** | Verschlüsselte Räume, Mitglieder, Kontakte, Rangliste – anpassbar mit Name, Farbe, Ton und Schriftgröße ([Chat](Chat)) |
 | **Schach** | Partie gegen ein Chat-Mitglied |
 | **Minispiel** | „Diskettenlager“ spielen, Level-Editor, Rekorde |
 | **Log** | Meldungen des Motors und der App, nach Schwere eingefärbt |
@@ -37,7 +37,23 @@ Einträge in der Bibliothek.
 | **Bibliothek** | Steam-Cover laden (an/aus), Cover-Zwischenspeicher leeren |
 | **Vertrauensliste** | Programme, die ohne Rückfrage starten; Einträge entfernen |
 | **Zusätzliche Laufwerke** | Bis zu zwei weitere Wechseldatenträger neben `A:` überwachen ([Laufwerke](Laufwerke)) |
+| **Sofort beenden** | Eine Tastenkombination festlegen, die die App ohne Rückfrage schließt (ab 3.1, siehe unten) |
 | **Floppy Launcher** | LED, ob der Motor läuft; Pfade (Programmordner, Benutzerdaten, Log), Version, Knöpfe zum Öffnen; *Nach Updates suchen* |
+
+### Sofort beenden
+
+Unter **Optionen → Sofort beenden** legst du mit **Festlegen…** eine Tastenkombination fest (zum Beispiel `Strg+F12`).
+Sie schließt Floppy Hub **auf der Stelle und ohne Rückfrage** – auch mitten im Chat, im Eingabefeld oder mit offenem
+Dialog. **Entfernen** schaltet sie wieder ab; standardmäßig ist keine festgelegt.
+
+- Sie wirkt, **solange das Fenster im Vordergrund ist**. Das Fenster geht sofort in die Taskleiste, dann beendet sich
+  die App normal (der Chat verabschiedet sich kurz).
+- Der **Motor** (Disketten-Start) läuft weiter – nur das App-Fenster geht zu.
+- Der Dialog fängt deine Taste auf und lehnt Ungeeignetes mit Begründung ab: **Alt+F4**, Kombinationen mit der
+  **Windows-Taste**, was Windows selbst belegt (Alt+Tab, Strg+Esc, …), **einzelne Zeichentasten** (die würden schon
+  beim Tippen schließen), **Strg+Alt+Zeichentaste** (das ist die AltGr-Taste, z. B. für @ und €) und die Kürzel der App
+  (F1, F5). Gut geeignet: Funktionstasten mit Strg oder Alt, z. B. `Strg+F12`, oder `Strg+Umschalt+Q`.
+- Gespeichert in `app.ini` unter `[app] quit_hotkey` ([Konfiguration](Konfiguration)).
 
 ## Kleine Extras
 
