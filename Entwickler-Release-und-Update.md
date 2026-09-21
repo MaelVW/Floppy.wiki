@@ -19,7 +19,7 @@
 
    ```bash
    git tag v3.0.1
-   git push origin App v3.0.1
+   git push origin <Themen-Zweig> v3.0.1
    ```
 
 5. **GitHub Actions** (`.github/workflows/release.yml`, ausgelöst durch Tags `v*`) baut auf `windows-latest`:
@@ -28,8 +28,9 @@
    Versionen **mit Bindestrich** werden als *Pre-release* markiert, alle anderen als reguläres Release (*Latest*).
 6. Kontrolle: Release-Seite öffnen, Setup laden, Prüfsumme vergleichen.
 
-> `main` ist **geschützt**: Änderungen kommen per Pull Request von `App` (**Merge-Commit**, nicht squashen – sonst ist
-> der getaggte Commit nicht mehr von `main` erreichbar).
+> `main` ist **geschützt**: Änderungen kommen per Pull Request aus dem jeweiligen Themen-Zweig (`Chat`, `Admin`,
+> `Feature-Erweiterungen`, …) – mit **Merge-Commit**, nicht squashen, sonst ist der getaggte Commit nicht mehr von
+> `main` erreichbar. Nach dem Merge steht auf `main` derselbe Stand wie im Release.
 
 Ein Lauf lässt sich auch manuell starten (*Actions → Release → Run workflow*): dann entsteht nur ein Artefakt, kein Release.
 

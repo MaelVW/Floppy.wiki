@@ -20,6 +20,7 @@
 - [Sicherheit](Sicherheit-und-Vertrauensliste)
 - [Datenschutz & Datenorte](Datenschutz-und-Datenorte)
 - [Versionen](Versionen)
+- [Roadmap](Roadmap)
 
 **Entwickeln**
 - [Architektur](Entwickler-Architektur)

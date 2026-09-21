@@ -43,6 +43,7 @@ Schach und Minispiel – und weiterhin als schlanke **Konsolen-Variante** (Power
 | [Sicherheit und Vertrauensliste](Sicherheit-und-Vertrauensliste) | Was Floppy Hub tut, um nichts Falsches zu starten |
 | [Datenschutz und Datenorte](Datenschutz-und-Datenorte) | Was den Rechner verlässt und wo Dateien liegen |
 | [Versionen](Versionen) | Änderungsverlauf von 1.0.0 bis heute |
+| [Roadmap](Roadmap) | Was als Nächstes kommt: Handy-Port, Download-Webseite, neue Features, Rebranding |
 
 **Entwickeln und Mitmachen**
 

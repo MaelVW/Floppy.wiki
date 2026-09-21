@@ -16,9 +16,11 @@ Im [Issue-Tracker](https://github.com/MaelVW/Floppy/issues). Bitte angeben:
 
 ## Selbst Hand anlegen
 
-1. Repository forken/klonen, Zweig `App` ist der Arbeitszweig, `main` ist der Stand des letzten Releases (geschützt).
+1. Repository forken/klonen. `main` ist der Stand des letzten Releases und **geschützt** – er wird nur über Pull
+   Requests aktualisiert. Gearbeitet wird in **Themen-Zweigen** (`Chat`, `Admin`, `Feature-Erweiterungen`,
+   `Handy-Port`; siehe [Roadmap](Roadmap)).
 2. Bauen und testen: [Bauen und Testen](Entwickler-Bauen-und-Testen); Aufbau: [Architektur](Entwickler-Architektur).
-3. Änderungen als **Pull Request** gegen `App`. Bitte klein und thematisch halten.
+3. Änderungen als **Pull Request** aus einem passenden Zweig. Bitte klein und thematisch halten.
 
 ### Regeln, die dem Projekt wichtig sind
 
@@ -34,9 +36,5 @@ Im [Issue-Tracker](https://github.com/MaelVW/Floppy/issues). Bitte angeben:
 
 ## Ideen für später
 
-- **Code-Duell**: ein Bot-Kampfspiel (visueller Block-Editor und JSON-Bots, 2D-Pixel-Art).
-- Weitere Admin-Funktionen (Rechte an weitere IDs vergeben).
-- Code-Signierung des Setups.
-- Eigene Grafiken (Pixel-Art, Blockbench) für die App.
-
-Die aktuelle Liste steht in den [Issues](https://github.com/MaelVW/Floppy/issues).
+Was geplant ist (Handy-Port, Download-Webseite, neue Features, Rebranding) steht in der [Roadmap](Roadmap). Die aktuelle
+Aufgabenliste steht in den [Issues](https://github.com/MaelVW/Floppy/issues).
