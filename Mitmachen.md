@@ -2,9 +2,15 @@
 
 Floppy Hub ist ein **privates Freizeitprojekt** (MIT-Lizenz, © 2026 MaelVW) – Rückmeldungen sind willkommen.
 
+## Fragen, Ideen und Austausch
+
+In den [Diskussionen](https://github.com/MaelVW/Floppy/discussions): **Q&A** für Fragen, **Ideas** für Vorschläge,
+**Show and tell** für eigene Disketten und Level, **Polls** für Umfragen und **Announcements** für Neuigkeiten
+(zum Beispiel zum [Rebranding](Roadmap)). Zum Einstieg: „Willkommen bei Floppy Hub“ (angeheftet).
+
 ## Fehler melden und Wünsche äußern
 
-Im [Issue-Tracker](https://github.com/MaelVW/Floppy/issues). Bitte angeben:
+Fehler im [Issue-Tracker](https://github.com/MaelVW/Floppy/issues). Bitte angeben:
 
 - Version (*Hilfe → Über Floppy Hub*) und Windows-Version,
 - Variante (App oder Konsole),

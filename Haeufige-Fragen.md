@@ -66,4 +66,5 @@ installiert und startet Floppy Hub neu. Einstellungen und Bibliothek bleiben. [I
 **Kann ich eigene Minispiel-Level bauen und teilen?** Ja, mit dem Level-Editor; als Textdatei oder auf Diskette.
 [Minispiel](Minispiel-Diskettenlager)
 
-**Wo melde ich Fehler oder Wünsche?** [Issues](https://github.com/MaelVW/Floppy/issues), siehe [Mitmachen](Mitmachen).
+**Wo melde ich Fehler, stelle ich Fragen oder äußere Wünsche?** Fehler als [Issue](https://github.com/MaelVW/Floppy/issues),
+Fragen und Ideen in den [Diskussionen](https://github.com/MaelVW/Floppy/discussions) – siehe [Mitmachen](Mitmachen).

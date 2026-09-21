@@ -32,7 +32,9 @@ So richtest du ein zusätzliches Laufwerk ein:
    Angeboten werden nur **Wechseldatenträger** – feste Laufwerke wie `C:` gibt es dort nicht.
 3. **Den Floppy Launcher neu starten** (Motor beenden und wieder starten oder abmelden/anmelden). Die Auswahl wird beim
    Start des Motors gelesen.
-4. Auf dem Stick eine `game.txt` ablegen (am einfachsten über *Bespielen* – siehe unten) – ab jetzt startet er wie eine Diskette.
+4. Auf dem Stick eine `game.txt` ablegen, z. B. `id=220` für ein Steam-Spiel ([game.txt-Referenz](game-txt-Referenz)) – ab
+   jetzt startet er wie eine Diskette. *Bespielen* schreibt zurzeit nur auf `A:`; für den Stick die Datei von Hand ablegen
+   (Vorlagen liegen im Ordner `beispiele` der Installation).
 
 Die Auswahl steht in der `FloppyLauncher.ini`:
 

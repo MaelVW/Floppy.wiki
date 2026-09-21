@@ -29,4 +29,4 @@
 - [Release und Update](Entwickler-Release-und-Update)
 - [Mitmachen](Mitmachen)
 
-[Download](https://github.com/MaelVW/Floppy/releases/latest) · [Issues](https://github.com/MaelVW/Floppy/issues)
+[Download](https://github.com/MaelVW/Floppy/releases/latest) · [Diskussionen](https://github.com/MaelVW/Floppy/discussions) · [Issues](https://github.com/MaelVW/Floppy/issues)

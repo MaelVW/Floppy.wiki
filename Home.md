@@ -6,6 +6,7 @@ Schach und Minispiel – und weiterhin als schlanke **Konsolen-Variante** (Power
 
 > [Neueste Version herunterladen](https://github.com/MaelVW/Floppy/releases/latest) ·
 > [Quellcode](https://github.com/MaelVW/Floppy) ·
+> [Fragen, Ideen und Austausch](https://github.com/MaelVW/Floppy/discussions) ·
 > [Fehler melden oder Wünsche äußern](https://github.com/MaelVW/Floppy/issues)
 
 ## Schnellstart
