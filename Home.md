@@ -55,6 +55,7 @@ Schach und Minispiel – und weiterhin als schlanke **Konsolen-Variante** (Power
 | [Entwickler: Bauen und Testen](Entwickler-Bauen-und-Testen) | Voraussetzungen, Befehle, Vorschau-Szenarien |
 | [Entwickler: Release und Update](Entwickler-Release-und-Update) | Versionierung, Release-Ablauf, wie das automatische Update funktioniert |
 | [Mitmachen](Mitmachen) | Issues, Pull Requests, Regeln fürs Repo |
+| [Erweiterungen (Modding)](https://github.com/MaelVW/Floppy/blob/main/docs/modding.md) | Eigene Reiter für Floppy Hub bauen, Beispiel zum Nachbauen |
 
 ---
 

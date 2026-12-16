@@ -4,7 +4,7 @@ Ein Ausblick, was als Nächstes kommt. Die Roadmap ist **keine feste Zusage**: R
 ändern. Was schon fertig ist, steht unter [Versionen](Versionen); einzelne Aufgaben und Fehler stehen in den
 [Issues](https://github.com/MaelVW/Floppy/issues).
 
-*Stand: 21. September 2026 (nach Version 3.2.0)*
+*Stand: 16. Dezember 2026 (nach Version 3.3.0)*
 
 ## Überblick
 
@@ -68,10 +68,10 @@ Adresse und Termin stehen noch nicht fest; sie werden hier bekanntgegeben.
 [Versionen](Versionen). Einen Fehler gefunden oder einen Wunsch? → [Fehlerbehebung](Fehlerbehebung),
 [Mitmachen](Mitmachen) und die [Issues](https://github.com/MaelVW/Floppy/issues).
 
-**Zuletzt fertig (Version 3.2):** [Steam-Spiele automatisch eintragen](Bibliothek-und-Bespielen) – ein Klick füllt die
-Bibliothek mit den installierten Steam-Spielen. **Davor (Version 3.1):** [Chat anpassen](Chat) (Name, Farbe, Ton,
-Erwähnungen, Schriftgröße) und
-[Sofort beenden](Die-App-im-Ueberblick) per Tastenkombination.
+**Zuletzt fertig (Version 3.3):** [Erweiterungen für Elios](https://github.com/MaelVW/Floppy/blob/main/docs/modding.md) –
+installierte Erweiterungen bekommen einen eigenen Reiter. **Davor (Version 3.2):**
+[Steam-Spiele automatisch eintragen](Bibliothek-und-Bespielen). **Noch davor (Version 3.1):** [Chat anpassen](Chat)
+(Name, Farbe, Ton, Erwähnungen, Schriftgröße) und [Sofort beenden](Die-App-im-Ueberblick) per Tastenkombination.
 
 **Arbeitszweige im Repository**, jeweils zu einem Thema:
 

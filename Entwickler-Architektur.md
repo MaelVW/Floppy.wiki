@@ -29,7 +29,8 @@ Daneben die **Konsolen-Variante** (PowerShell, V1) – unabhängig, gleiche `gam
 | `installer/FloppyHub.iss` | Inno-Setup-Skript, beide Varianten |
 | `build/` | `Build-App.ps1` (Tests, Motor, Godot-Export), `Build-Installer.ps1`, Signierung |
 | `*.ps1`, `beispiele/` | Konsolen-Variante und Vorlagen |
-| `docs/` | Planung (`APP-PLAN.md`), Signierung, Release-Texte |
+| `docs/` | Planung (`APP-PLAN.md`), Signierung, Release-Texte, `modding.md` (Erweiterungen für Elios) |
+| `beispiel-mod/` | Lauffähige Beispiel-Erweiterung (siehe `docs/modding.md`) |
 
 ## Floppy.Core – die Bausteine
 
@@ -42,6 +43,7 @@ Daneben die **Konsolen-Variante** (PowerShell, V1) – unabhängig, gleiche `gam
 | Schach | `Chess/ChessBoard` (vollständige Regeln), `ChessTypes`, `Chat/ChessGame` |
 | Minispiel | `LevelPack`, `SokobanGame`, `GameScoring`, `ScoreBoard`, `LevelDraft` |
 | Updates | `IUpdateFeed`, `GitHubReleaseFeed`, `UpdateDownloader`, `UpdateInstaller` |
+| Modding | `Mods/ModManifestFile` (`mod.json`), `Mods/TabEntryFile` (Floppy Hubs eigenes `tab.json`-Format), `Mods/ModLoader`, `Mods/ModState` - siehe `docs/modding.md` |
 
 ## Grundsätze
 

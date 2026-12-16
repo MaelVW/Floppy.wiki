@@ -6,6 +6,14 @@ Die vollständigen Release-Texte stehen bei den [Releases](https://github.com/Ma
 Versionsschema: `MAJOR.MINOR.PATCH`; Versionen **mit Bindestrich** (`-beta.N`) sind Vorabversionen. Ab **3.0.0**
 gibt es keine Betas mehr – neue Releases sind reguläre Versionen.
 
+## 3.3.0 – Erweiterungen für Elios (2026-12-16)
+
+- **Erweiterungen (Modding):** Über [Elios](https://github.com/MaelVW/Floppy/blob/main/docs/modding.md) installierte
+  Erweiterungen bekommen einen eigenen Reiter in der Werkzeugleiste. Eine Erweiterung liefert nie Code, nur eine
+  kleine Beschreibung ihres Reiters (Text, Notizfeld, Haken, Speichern-Knopf); eine kaputte wird übersprungen und im
+  Log vermerkt, nie ein Absturz. Erweiterungen liegen unter `%LOCALAPPDATA%\FloppyHub\mods`.
+- Entwickler-Anleitung mit Beispiel: `docs/modding.md` im Repository.
+
 ## 3.2.0 – Steam-Bibliothek auf Knopfdruck (2026-09-21)
 
 - **Steam durchsuchen:** In der Bibliothek füllt ein Klick die Liste mit den installierten Steam-Spielen – auch von

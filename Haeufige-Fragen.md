@@ -68,6 +68,13 @@ und bist bei Ablauf oder Aufhebung automatisch wieder dabei. Private Räume sind
 *Anpassen…*. Dort stellst du auch einen Ton bei neuen Nachrichten, die Hervorhebung von Erwähnungen und die
 Schriftgröße ein. [Chat anpassen](Chat)
 
+## Erweiterungen
+
+**Was ist der neue Reiter, den ich nicht kenne?** Eine über [Elios](https://github.com/MaelVW/Floppy/blob/main/docs/modding.md)
+installierte Erweiterung (ab Version 3.3). Sie liefert nie Code, nur Text/JSON für ihren eigenen Reiter.
+
+**Wie baue ich selbst eine Erweiterung?** Anleitung mit Beispiel in `docs/modding.md` im Repository.
+
 ## Updates
 
 **Wie aktualisiere ich?** Die App meldet sich selbst; *Jetzt aktualisieren* lädt das Setup, prüft die Prüfsumme,

@@ -19,6 +19,10 @@ Bildschirme).
 | **Log** | Meldungen des Motors und der App, nach Schwere eingefärbt |
 | **Optionen** | Einstellungen (siehe unten) |
 
+Hast du über [Elios](https://github.com/MaelVW/Floppy/blob/main/docs/modding.md) eine Erweiterung installiert (ab 3.3),
+erscheint dafür ein weiterer Reiter mit ihrem eigenen Namen und Symbol – fest in der Werkzeugleiste, aber (noch) nicht
+im Menü *Ansicht*.
+
 Die Menüs *Datei*, *Diskette*, *Ansicht*, *Extras* und *Hilfe* führen zu denselben Ansichten, außerdem zu
 *Häufige Fragen* und *Über Floppy Hub*.
 
